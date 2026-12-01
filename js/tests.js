@@ -3,7 +3,7 @@
 // You do not need to change this file. Open exercises/tests.html
 // with Live Server: every red line is a function that is not finished yet.
 // =====================================================================
-import * as logic from '../../js/logic.js';
+import * as logic from './logic.js';
 
 const results = [];
 

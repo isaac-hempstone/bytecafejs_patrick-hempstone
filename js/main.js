@@ -1,6 +1,7 @@
 // =====================================================================
 // main.js – The Byte Café
-// Team: Partner A ____________________  Partner B ____________________
+// Team: Partner A Isaac Hempstone Muga (COM/3489/26)
+//       Partner B Patrick ____________________ (COM/3430/26)
 //
 // Loaded with <script type="module">, so it runs after the HTML is parsed.
 // Work through the PARTS in order. Write a short comment above each

@@ -53,7 +53,7 @@ h2::after {                   /* pseudo-element: decorative underline */
   height: 4px;
   margin: 0.5rem auto 0;
   background: var(--gold);
-  border-radius: 2px;
+  border-radius: 3px;
 }
 
 img {
@@ -616,6 +616,7 @@ main > section {             /* child combinator */
   font-weight: 600;
   color: #2e7d4f;
 }
+
 
 @media (max-width: 640px) {
   .booking-form .error,

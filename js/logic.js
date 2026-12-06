@@ -49,5 +49,3 @@ export function addToOrder(order, item) {
 export function removeFromOrder(order, id) {
   return order.filter((line) => line.id !== id);
 }
-" filePath">
-/home/flynn-red/bytecafejs_patrick-hempstone/logic.js
